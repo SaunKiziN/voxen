@@ -5,7 +5,7 @@ VOXEN is an alpha-stage communication platform for small groups that need lightw
 The project is desktop-first, built around a Tauri app that connects to a server. During the Alpha, the deployment model is intentionally simple: a centralized server can host the current VOXEN experience while the product, packaging, and desktop flows continue to evolve.
 
 > [!IMPORTANT]
-> VOXEN is in active Alpha development. APIs, configuration, desktop packaging, and runtime behavior may change without notice.
+> VOXEN is currently in private Alpha, with development paused. APIs, configuration, desktop packaging, and runtime behavior may change if development resumes.
 
 ## Current Features
 
