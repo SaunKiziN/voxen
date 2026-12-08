@@ -1,4 +1,4 @@
-# Sharkord Roadmap
+# VOXEN Roadmap (based on Sharkord)
 
 **This is a work in progress and is subject to change.**
 
